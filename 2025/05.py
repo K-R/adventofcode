@@ -24,7 +24,6 @@ for product in products:
         lower_limit, upper_limit = [int(number) for number in id_range.split('-')]
 
         if int(product) <= upper_limit and int(product) >= lower_limit:
-            # print(f"prodct {product} is fresh!")
             is_fresh = True
             break
 
@@ -36,5 +35,3 @@ print(f"{fresh_products} fresh products")
 
 end = time.time()
 print(f"{end - start:.2f} seconden")
-
-print(list(range(3, 5 + 1)))
