@@ -1,6 +1,7 @@
 from math import prod
 from collections import Counter
 from pathlib import Path
+
 def timer(func):
     def inner():
         from time import time
@@ -17,7 +18,6 @@ def timer(func):
 def get_puzzle_number() -> str:
     current_file = Path(__file__)
     return current_file.name.replace(current_file.suffix, "")
-
 
 def get_travel_distances(pattern: str) -> dict[str, int]:
     distances = dict()
